@@ -1,0 +1,10 @@
+{
+  "model": "attention_unet3d",
+  "best_val_dice": 0.7368377216522493,
+  "best_epoch": 90,
+  "final_train_loss": 0.23253975184538314,
+  "final_val_loss": 0.25204032248988445,
+  "best_wt": 0.8838008861152493,
+  "best_tc": 0.8637647929584118,
+  "best_et": 0.8561364557205478
+}

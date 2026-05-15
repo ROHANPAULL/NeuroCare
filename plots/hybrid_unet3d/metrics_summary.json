@@ -1,0 +1,10 @@
+{
+  "model": "hybrid_unet3d",
+  "best_val_dice": 0.7563877864045371,
+  "best_epoch": 83,
+  "final_train_loss": 0.20410698502487742,
+  "final_val_loss": 0.2193090310510324,
+  "best_wt": 0.8925958105495998,
+  "best_tc": 0.8563354276880926,
+  "best_et": 0.8600205060924546
+}

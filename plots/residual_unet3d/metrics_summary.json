@@ -1,0 +1,10 @@
+{
+  "model": "residual_unet3d",
+  "best_val_dice": 0.7552981515018429,
+  "best_epoch": 76,
+  "final_train_loss": 0.21357196446546575,
+  "final_val_loss": 0.22473411839835497,
+  "best_wt": 0.8867397893856929,
+  "best_tc": 0.8727915946926389,
+  "best_et": 0.8518900633380512
+}

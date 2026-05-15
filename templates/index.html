@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D U-Net Brain Tumor Segmentation - Results</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-brand">
+        <span class="logo">🧠</span>
+        <span>3D U-Net Brain Tumor Segmentation</span>
+      </div>
+    </nav>
+
+    <main class="container">
+      <!-- Winner Banner -->
+      <div id="winner-banner" class="winner-banner">
+        <div class="winner-content">
+          <div class="winner-trophy">🏆</div>
+          <div class="winner-info">
+            <h2 class="winner-title">
+              Winner: <span id="winner-name">Loading...</span>
+            </h2>
+            <div class="winner-stats">
+              <div class="stat-item">
+                <span class="stat-label">Best Dice Score</span>
+                <span id="winner-dice" class="stat-value">-</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Whole Tumor</span>
+                <span id="winner-wt" class="stat-value">-</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Tumor Core</span>
+                <span id="winner-tc" class="stat-value">-</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Enhancing Tumor</span>
+                <span id="winner-et" class="stat-value">-</span>
+              </div>
+            </div>
+            <p id="winner-improvement" class="winner-improvement"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Page -->
+      <section id="results-page" class="page active">
+        <div class="card">
+          <h2>📈 Results Summary</h2>
+          <div id="results-table-container">
+            <p class="empty-text">Loading results...</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>📊 Training Curves</h2>
+          <div id="training-curves" class="plots-grid">
+            <p class="empty-text">Loading plots...</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>🎯 Model Comparison</h2>
+          <div id="comparison-plots" class="plots-grid">
+            <p class="empty-text">Loading comparison plots...</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>📁 Individual Model Results</h2>
+          <div id="model-plots" class="plots-grid">
+            <p class="empty-text">Loading model plots...</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>📝 Model Architectures</h2>
+          <div class="model-tabs">
+            <button class="tab-btn active" data-model="unet3d">3D U-Net</button>
+            <button class="tab-btn" data-model="attention_unet3d">
+              Attention
+            </button>
+            <button class="tab-btn" data-model="residual_unet3d">
+              Residual
+            </button>
+            <button class="tab-btn" data-model="hybrid_unet3d">Hybrid</button>
+          </div>
+          <pre id="model-summary" class="code-block">
+Select a model to view its architecture</pre
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Image Modal -->
+    <div id="image-modal" class="modal">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <img id="modal-image" src="" alt="Full size image" />
+        <p id="modal-caption" class="modal-caption"></p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>Hybrid Attention-Residual 3D U-Net for Brain Tumor Segmentation</p>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>
